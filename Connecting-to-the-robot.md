@@ -1,10 +1,12 @@
-## Connection
+## WiFi Connection
 
 network name: `Ari-Wifi`
-
 Pwd: `visitLincoln`
 
-```
-Notes: We did set up the robot so that the Ethernet is connected to the socket on the wall and it gets assigned an IP from the Uni DHCP. 
-That way it can be accessed by any other PC on the eth network, and it is pingable as `ari-35c.network.uni` or `ari-35c`
-```
+## ETH connection
+
+The robot is setup to receive an IP assigned by the university ETH DHCP. If the robot is connected to the Uni ETH network, it is reachable at the address `10.5.32.6`
+
+
+## Robot network config
+![Screenshot from 2025-07-02 16-22-04](https://github.com/user-attachments/assets/90f3d8a4-7cca-478a-b535-ed05062f7b92)
