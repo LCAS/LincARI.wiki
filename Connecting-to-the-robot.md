@@ -1,6 +1,7 @@
 ## WiFi Connection
 
 network name: `ari`
+
 Pwd: `password`
 
 ## ETH connection
