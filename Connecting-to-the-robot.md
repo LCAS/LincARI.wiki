@@ -1,7 +1,7 @@
 ## WiFi Connection
 
-network name: `Ari-Wifi`
-Pwd: `visitLincoln`
+network name: `ari`
+Pwd: `password`
 
 ## ETH connection
 
